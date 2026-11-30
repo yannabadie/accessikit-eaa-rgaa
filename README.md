@@ -56,7 +56,6 @@
 ## Companion EU RegTech Tools
 
 - **CRA-SBOM-Guard (EU Cyber Resilience Act Art. 14):** https://yannabadie.github.io/cra-sbom-guard/
-- **FacturKit 2027 (Factur-X 1.09.2 & 159 PA Comparator):** https://yannabadie.github.io/facturkit-2027/
 
 ## License
 
